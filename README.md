@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/35644386/README.1.md)
+[README.md](https://github.com/user-attachments/files/35644386/README.1.md)
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=220&section=header&text=Hi,%20I%27m%20Aziz&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Engineer%20%7C%20Building%20AI%20systems%20that%20are%20measured%20before%20they%20are%20trusted&descSize=18&descAlignY=58" alt="Hi, I'm Aziz" width="100%"/>
