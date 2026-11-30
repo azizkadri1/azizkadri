@@ -1,14 +1,23 @@
-[README.md](https://github.com/user-attachments/files/35644353/README.md)
-# azizkadri<h1 align="center">Mohamed Aziz Kadri</h1>
-<p align="center"><b>Data Science Engineering Student | Machine Learning, Computer Vision, LLM Applications</b></p>
+[README (1).md](https://github.com/user-attachments/files/35644386/README.1.md)
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/aziz-kadri-51b3a03a0">LinkedIn</a> ·
-  <a href="https://github.com/azizkadri1?tab=repositories">GitHub repositories</a> ·
-  <a href="mailto:mohamedaziz.kadri@esprit.tn">Email</a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=220&section=header&text=Hi,%20I%27m%20Aziz&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Engineer%20%7C%20Building%20AI%20systems%20that%20are%20measured%20before%20they%20are%20trusted&descSize=18&descAlignY=58" alt="Hi, I'm Aziz" width="100%"/>
 
-I build AI systems that are measured before they are trusted: from medical-imaging models to LLM-powered agents.
+<a href="https://github.com/azizkadri1">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=4F8EF7&center=true&vCenter=true&width=760&height=40&lines=Medical+imaging+%C2%B7+LLM+systems+%C2%B7+Evaluation;RAG+%C2%B7+Agents+%C2%B7+QLoRA+fine-tuning;Always+measuring%2C+always+learning" alt="Typing animation" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/azizkadri1"><img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/aziz-kadri-51b3a03a0"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=555555" alt="LinkedIn"/></a>
+<a href="mailto:mohamedaziz.kadri@esprit.tn"><img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email"/></a>
+
+<p><b>Data Science Engineering Student | Machine Learning, Computer Vision, LLM Applications</b></p>
+
+<p>I build AI systems that are measured before they are trusted: from medical-imaging models to LLM-powered agents.</p>
+
+</div>
 
 ---
 
@@ -122,3 +131,5 @@ No public dataset fit, so I generated labelled traffic with **NS-3** across seve
 I'm looking for a **6-month end-of-studies internship (PFE)** in ML / AI from early 2027, and I'm happy to talk about medical imaging, LLM applications and evaluation.
 
 💼 [LinkedIn](https://linkedin.com/in/aziz-kadri-51b3a03a0) · 🐙 [GitHub repositories](https://github.com/azizkadri1?tab=repositories) · ✉️ [mohamedaziz.kadri@esprit.tn](mailto:mohamedaziz.kadri@esprit.tn)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=120&section=footer" alt="" width="100%"/>
